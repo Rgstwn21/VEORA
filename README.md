@@ -1,2 +1,1 @@
-# VEORA
-VEORA REBORN INC adalah website ekosistem production yang bisa di aktifkan melalui server online.
+VEORA ONE (v36.4.3) — Platform SaaS enterprise & manajemen perjalanan/Umrah terintegrasi berbasis PHP & MySQL/MariaDB yang mencakup otomasi invoice, rekonsiliasi payment gateway, portal broker & royalti, manajemen dokumen visa, HR/payroll, serta buku besar keuangan.
